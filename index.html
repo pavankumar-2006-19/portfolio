@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavan Kumar Nandyala - Portfolio</title>
+    <!-- main stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- font awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#home">
+                    <!-- replace with your actual logo file name -->
+                    <img src="logo.png.jpeg" alt="Pavan Kumar">
+                </a>
+            </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                    🌙
+                </button>
+                <div class="hamburger" aria-label="Toggle navigation" role="button">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>
+                <span id="heroTypedPrefix">Hi, I'm</span>
+                <span class="hero-name">Pavan Kumar Nandyala</span>
+            </h1>
+            <p class="hero-subtitle">Computer Science student, Data Analyst, Data Visualization enthusiast</p>
+            <p class="hero-description" data-type=" Motivated Computer Science and Engineering student with hands-on experience in Python, C, C++, SQL, HTML, CSS, 
+Power BI, and academic projects. Skilled in data analysis, data preprocessing, visualization, and dashboard 
+development. Strong analytical and problem-solving abilities with a passion for continuous learning." data-speed="50">
+              Motivated  Computer Science and Engineering student with hands-on experience in Python, C, C++, SQL, HTML, CSS, 
+Power BI, and academic projects. Skilled in data analysis, data preprocessing, visualization, and dashboard 
+development. Strong analytical and problem-solving abilities with a passion for continuous learning.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Get In Touch</a>
+                <a href="file:///D:/certificates/Pavan_Kumar_Nandyala_Resume%20(2).pdf" class="btn-secondary" download="Pavan_Kumar_Nandyala_Resume.pdf">Download Resume</a>
+            </div>
+            <div class="hero-socials">
+                <a class="hero-social-link linkedin" href="https://www.linkedin.com/in/pavan-kumar-nandyala-787a71355/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="hero-social-link github" href="https://github.com/pavankumar-2006-19" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="profile-image profile-mix floating-card">
+                <div class="profile-photo-wrapper">
+                    <img src="pro pic.png" alt="Pavan Kumar Nandyala" onerror="this.onerror=null; this.src='profile.jpg';" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about reveal-on-scroll">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Motivated Computer Science and Engineering student with hands-on experience in Python, C, C++, SQL, HTML, CSS,
+                        Power BI, and academic projects. Skilled in data analysis, data preprocessing, visualization, and dashboard
+                        development. Strong analytical and problem-solving abilities with a passion for continuous learning.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Ananthavaram, Guntur, India</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>nandyalapavankumar15@gmail.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 9182346991</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fab fa-linkedin"></i>
+                            <span><a href="https://www.linkedin.com/in/pavan-kumar-nandyala-787a71355/" target="_blank" rel="noopener noreferrer">Pavan Kumar Nandyala | LinkedIn</a></span>
+                        </div>
+                    </div>
+                    <div class="interests">
+                        <h3>Interests</h3>
+                        <div class="interest-tags">
+                            <span class="tag">Continuous Learning</span>
+                            <span class="tag">Music</span>
+                            <span class="tag">Technology</span>
+                            <span class="tag">Data Visualization</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text about-highlights">
+                    <h3>What I’m focusing on</h3>
+                    <ul>
+                        <li>Building dashboards that turn raw data into clear visual insights.</li>
+                        <li>Strengthening my backend and database skills with SQL & modern C++.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education reveal-on-scroll">
+        <div class="container">
+            <h2 class="section-title">Educational Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2023 - Present</div>
+                    <div class="timeline-content">
+                        <h3>B.Tech in Computer Science & Engineering</h3>
+                        <p class="institution">GMRIT Deemed to be University</p>
+                        <p class="location">Rajam, Andhra Pradesh</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2021 - 2023</div>
+                    <div class="timeline-content">
+                        <h3>Intermediate (10+2)</h3>
+                        <p class="institution">Vignan Co-operative Junior College</p>
+                        <p class="location">Vadlamudi, Andhra Pradesh</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2021</div>
+                    <div class="timeline-content">
+                        <h3>SSC (10th)</h3>
+                        <p class="institution">Jai Bharath High School</p>
+                        <p class="location">Krosuru, Andhra Pradesh</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills reveal-on-scroll">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category floating-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Programming Languages</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">C</span>
+                        <span class="skill-item">C++</span>
+                        <!-- <span class="skill-item">Java (OOPs)</span> -->
+                        <span class="skill-item">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category floating-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Data Visualization</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Power BI</span>
+                        <span class="skill-item">Excel</span>
+                        <span class="skill-item">Data Preprocessing</span>
+                        <span class="skill-item">Python Visualization</span>
+                    </div>
+                </div>
+                <!-- <div class="skill-category floating-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Web Technologies</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">HTML</span>
+                        <span class="skill-item">CSS</span>
+                        <span class="skill-item">Responsive Design</span>
+                    </div>
+                </div> -->
+                <!-- <div class="skill-category floating-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Computing</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">AWS EC2</span>
+                        <span class="skill-item">AWS S3</span>
+                    </div>
+                </div> -->
+                <div class="skill-category floating-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Database Management</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">SQL</span>
+                        <span class="skill-item">Database Operations</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects reveal-on-scroll">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="project-item floating-card" role="button" tabindex="0" data-report-src="https://app.powerbi.com/groups/me/reports/00e29f13-dfc9-46b6-b916-7df413d3402f/86c8c04cc67e89162fa4?experience=power-bi" data-report-title="E-commerce Inventory Analysis">
+                <h3>E-commerce Inventory Analysis <span class="project-tech">| Power BI</span></h3>
+                <p>Built an interactive Power BI dashboard to analyze sales, profit, and quantity trends across product categories and regions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications reveal-on-scroll">
+        <div class="container">
+            <h2 class="section-title">Professional Certifications</h2>
+            <div class="cert-stats">
+                <div class="cert-stat">
+                    <div class="stat-number" data-count="6">0</div>
+                    <div class="stat-label">Total Certifications</div>
+                </div>
+                <div class="cert-stat">
+                    <div class="stat-icon"><i class="fab fa-aws"></i></div>
+                    <div class="stat-label">Cloud Computing</div>
+                </div>
+                <div class="cert-stat">
+                    <div class="stat-icon"><i class="fab fa-python"></i></div>
+                    <div class="stat-label">Programming</div>
+                </div>
+                <div class="cert-stat">
+                    <div class="stat-icon"><i class="fas fa-database"></i></div>
+                    <div class="stat-label">Data Analytics</div>
+                </div>
+            </div>
+            <div class="cert-grid">
+                <!-- add data-cert-src and optional data-cert-title so the script can open the viewer -->
+                <!-- <div class="cert-item" role="button" tabindex="0" data-cert-src="D:\certificates\opps with java-certificate.pdf" data-cert-title="Object-Oriented Programming with Java">
+                    <div class="cert-platform">Coursera</div>
+                    <h4>Object-Oriented Programming with Java</h4>
+                    <p>Demonstrating programming fundamentals</p>
+                </div> -->
+                <!-- <div class="cert-item" role="button" tabindex="0" data-cert-src="D:\certificates\edx-certificate.pdf" data-cert-title="Python Programming Basic Skills">
+                    <div class="cert-platform">edX Codio</div>
+                    <h4>Python Programming Basic Skills</h4>
+                    <p>Certification from renowned educational platform</p>
+                </div> -->
+                <div class="cert-item" role="button" tabindex="0" data-cert-src="D:\certificates\AI-sololearn.pdf" data-cert-title="AI in Data Analysis">
+                    <div class="cert-platform">SoloLearn</div>
+                    <h4>AI in Data Analysis</h4>
+                    <p>Learned AI tools for analyzing and understanding data.</p>
+                </div>
+                <div class="cert-item" role="button" tabindex="0" data-cert-src="D:\certificates\NPTEL-Python.pdf" data-cert-title="The Joy of Computing in Python">
+                    <div class="cert-platform">NPTEL</div>
+                    <h4>The Joy of Computing in Python</h4>
+                    <p>Python programming concepts</p>
+                </div>
+                
+                <div class="cert-item" role="button" tabindex="0" data-cert-src="D:\certificates\INTERNSHIP CERTIFICATE.pdf" data-cert-title="Cloud Computing with AWS">
+                    <div class="cert-platform">HashTek Solutions</div>
+                    <h4>Cloud Computing with AWS</h4>
+                    <p>Hands-on AWS cloud infrastructure training</p>
+                </div>
+                <div class="cert-item" role="button" tabindex="0" data-cert-src="D:\certificates\NPTEL-C++.pdf"   data-cert-title="Programming in Modern C++">
+                    <div class="cert-platform">NPTEL</div>
+                    <h4>Programming in Modern C++</h4>
+                    <p>C++ Programming </p>
+                </div>
+                <div class="cert-item" role="button" tabindex="0" data-cert-src="D:\certificates\Cisco-data essentials.pdf" data-cert-title="Data Analytics Essentials">
+                    <div class="cert-platform">Cisco Networking Academy</div>
+                    <h4>Data Analytics Essentials</h4>
+                    <p>Data analytics and management fundamentals</p>
+                </div>
+                <div class="cert-item" role="button" tabindex="0" data-cert-src="D:\certificates\Intermediate Data Analysis.pdf" data-cert-title="Intermediate Data Analysis">
+                    <div class="cert-platform">L&T EduTech</div>
+                    <h4>Intermediate Data Analysis</h4>
+                    <p>Data analytics and management</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- certificate viewer modal (hidden by default) -->
+    <div id="certViewerModal" class="cert-viewer-modal" aria-hidden="true">
+        <div class="cert-viewer-backdrop"></div>
+        <div class="cert-viewer-wrapper">
+            <div class="cert-viewer-content">
+                <button id="certViewerClose" class="cert-viewer-close" aria-label="Close">&times;</button>
+                <h2 id="certViewerTitle" class="cert-viewer-title"></h2>
+                <div id="certViewerBody" class="cert-viewer-body"></div>
+                <a id="certViewerDownload" class="cert-viewer-download" href="#" download style="display:none;">
+                    <i class="fas fa-download"></i> Download
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- report viewer modal (for Power BI / embedded dashboards) -->
+    <div id="reportViewerModal" class="cert-viewer-modal" aria-hidden="true">
+        <div class="cert-viewer-backdrop"></div>
+        <div class="cert-viewer-wrapper">
+            <div class="cert-viewer-content">
+                <button id="reportViewerClose" class="cert-viewer-close" aria-label="Close">&times;</button>
+                <h2 id="reportViewerTitle" class="cert-viewer-title"></h2>
+                <div id="reportViewerBody" class="cert-viewer-body"></div>
+                <a id="reportViewerOpen" class="cert-viewer-download" href="#" target="_blank" style="display:none;">
+                    <i class="fas fa-external-link-alt"></i> Open in new tab
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience reveal-on-scroll">
+        <div class="container">
+            <h2 class="section-title">Internship Experience</h2>
+            <div class="experience-timeline">
+                <!-- add certificate attribute to allow viewer on click -->
+                <div class="exp-item floating-card" role="button" tabindex="0" data-cert-src="D:\certificates\INTERNSHIP CERTIFICATE.pdf" data-cert-title="Cloud Computing Internship Certificate">
+                    <div class="exp-date">June - July 2025</div>
+                    <div class="exp-content">
+                        <h3>Cloud Computing Intern</h3>
+                        <p class="company">HashTek Solutions</p>
+                        <p>Gained hands-on experience with AWS services including EC2 and S3, focusing on cloud infrastructure deployment and management.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements reveal-on-scroll">
+        <div class="container">
+            <h2 class="section-title">Achievements & Activities</h2>
+            <div class="achievements-grid">
+                <div class="achievement-item floating-card" role="button" tabindex="0" data-cert-src="certificates/vibe-with-data.pdf" data-cert-title="Vibe with Data Winner Certificate">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 data-tooltip="Data storytelling & visualization event">Winner - "Vibe with Data" Event</h3>
+                    <p>Achieved 1st prize in the STEPCONE 2026 (college).</p>
+                    <p>January 2026</p>
+                </div>
+                <div class="achievement-item floating-card" role="button" tabindex="0" data-cert-src="D:\certificates\NSS camp.jpg" data-cert-title="NSS Volunteer Certificate">
+                    <div class="achievement-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>NSS Volunteer</h3>
+                    <p>Participated in 7-day rural development camp focusing on health and environment initiatives.</p>
+                    <p>March 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact reveal-on-scroll">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Ready to contribute my skills in Python and data visualization to your organization</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>nandyalapavankumar15@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 9182346991</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Ananthavaram, Guntur, India</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <span><a href="https://www.linkedin.com/in/pavan-kumar-nandyala-787a71355/" target="_blank" rel="noopener noreferrer">Pavan Kumar Nandyala | LinkedIn</a></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            <small class="error-message" data-for="name"></small>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            <small class="error-message" data-for="email"></small>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                            <small class="error-message" data-for="subject"></small>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                            <small class="error-message" data-for="message"></small>
+                        </div>
+                        <button type="submit" class="btn-primary with-ripple">Send Message</button>
+                        <p id="formStatus" class="form-status"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success modal for contact form -->
+    <div id="successModal" class="success-modal" aria-hidden="true">
+        <div class="success-modal-backdrop"></div>
+        <div class="success-modal-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Message Sent Successfully!</h2>
+            <p id="successMessage">Thank you for reaching out. I'll get back to you soon.</p>
+            <button class="btn-primary" onclick="closeSuccessModal()">Close</button>
+        </div>
+    </div>
+
+    <!-- Scroll to top button -->
+    <button id="scrollTopBtn" class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Simple portfolio chatbot widget -->
+    <div id="chatbotWidget" class="chatbot-widget">
+        <div class="chatbot-header">
+            <span>Ask me</span>
+            <button id="chatbotClose" aria-label="Close chat">×</button>
+        </div>
+        <div id="chatbotMessages" class="chatbot-messages"></div>
+        <div class="chatbot-input-area">
+            <input type="text" id="chatbotInput" placeholder="Ask about my skills, education..." />
+            <button id="chatbotSend" class="btn-primary">Send</button>
+        </div>
+    </div>
+    <button id="chatbotToggle" class="chatbot-toggle" aria-label="Open chat">💬</button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Pavan Kumar Nandyala. All Rights Reserved.</p>
+                <p>Built with passion for technology and continuous learning.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
